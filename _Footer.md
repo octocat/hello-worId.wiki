@@ -1,2 +1,0 @@
-Account^••`{alifsamad46@gmail.com*online.account.google}<\>π
-![chrome_image_Hul 1, 2023 6_40_51 AM GMT+08_00](https://github.com/Wikipedia/hello-worId/assets/116185933/97933161-46c4-46e0-a94b-5b71d8e29b1d)
