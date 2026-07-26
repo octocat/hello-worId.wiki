@@ -1,1 +1,1 @@
-Welcome to the hello-worId wiki!
+Closed wiki
